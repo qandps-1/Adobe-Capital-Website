@@ -9,6 +9,7 @@
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
         body { font-family: 'Inter', system-ui, sans-serif; }
         .heading { font-family: 'Playfair Display', sans-serif; }
+        .bio-anchor { scroll-margin-top: 12rem; }
     </style>
 </head>
 <body class="bg-zinc-950 text-white">
@@ -44,7 +45,7 @@
 
         <div class="space-y-24">
             <!-- Bob -->
-            <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div id="robert-smith" class="bio-anchor grid md:grid-cols-12 gap-12 items-center">
                 <div class="md:col-span-5 flex justify-center">
                     <img src="bob.png" class="rounded-3xl w-80 h-80 object-cover object-top shadow-2xl">
                 </div>
@@ -59,7 +60,7 @@
             </div>
 
             <!-- Preston -->
-            <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div id="preston-smith" class="bio-anchor grid md:grid-cols-12 gap-12 items-center">
                 <div class="md:col-span-5 flex justify-center">
                     <img src="preston.jpeg" class="rounded-3xl w-80 h-80 object-cover shadow-2xl">
                 </div>
@@ -71,7 +72,7 @@
             </div>
 
             <!-- Rich -->
-            <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div id="richard-smith" class="bio-anchor grid md:grid-cols-12 gap-12 items-center">
                 <div class="md:col-span-5 flex justify-center">
                     <img src="rich.png" class="rounded-3xl w-80 h-80 object-cover shadow-2xl">
                 </div>
@@ -82,20 +83,8 @@
                 </div>
             </div>
 
-            <!-- Robin -->
-            <div class="grid md:grid-cols-12 gap-12 items-center">
-                <div class="md:col-span-5 flex justify-center">
-                    <img src="robin.jpeg" class="rounded-3xl w-80 h-80 object-cover shadow-2xl">
-                </div>
-                <div class="md:col-span-7">
-                    <h2 class="text-3xl font-semibold">Robin Bloomfield</h2>
-                    <p class="text-amber-400">Director of Operations / Office Manager</p>
-                    <p class="mt-6 text-lg leading-relaxed">Robin Bloomfield has over 20 years of experience in the legal field and in office administration and management. She brings with her a wealth of knowledge and leadership to every role she undertakes. Her background spans a wide range of legal practices, including state and federal litigation, medical malpractice law, personal injury law, employment law, school administration law, school financial regulations and school election law. This diverse expertise has equipped her with a deep understanding of complex legal operations and the ability to manage multifaceted projects with precision. Robin is known for her exceptional organizational skills, key attention to detail, and a results-driven approach. She excels at managing operations, streamlining processes, and ensuring that projects are seen through to successful completion. Her time management and ability to prioritize make her a reliable leader in fast-paced, high-stakes environments. Beyond her professional accomplishments, Robin is a dedicated community member. She has been an active volunteer in her church, community and local public schools, serving as PTO treasurer, fundraising & event coordinator and volunteering as a Reading Recovery Coordinator, where she organized and led community volunteers to support early literacy initiatives. Her commitment to service, both in and out of the office, reflects her collaborative spirit and strong leadership. Robin’s blend of legal expertise, operational savvy, and community involvement, make her a dynamic and dependable force in any organization.</p>
-                </div>
-            </div>
-
             <!-- Wendy -->
-            <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div id="wendy-smith" class="bio-anchor grid md:grid-cols-12 gap-12 items-center">
                 <div class="md:col-span-5 flex justify-center">
                     <img src="wendy.jpeg" class="rounded-3xl w-80 h-80 object-cover shadow-2xl">
                 </div>
@@ -107,7 +96,7 @@
             </div>
 
             <!-- George -->
-            <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div id="george-sampas" class="bio-anchor grid md:grid-cols-12 gap-12 items-center">
                 <div class="md:col-span-5 flex justify-center">
                     <img src="george.jpg" class="rounded-3xl w-80 h-80 object-cover shadow-2xl">
                 </div>
@@ -121,8 +110,22 @@
                 </div>
             </div>
 
+            <!-- Anna -->
+            <div id="anna-sampas" class="bio-anchor grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-5 flex justify-center">
+                    <img src="anna.jpg" class="rounded-3xl w-80 h-80 object-cover object-top shadow-2xl">
+                </div>
+                <div class="md:col-span-7">
+                    <h2 class="text-3xl font-semibold">Anna Sampas</h2>
+                    <p class="text-amber-400">IP Advisor</p>
+                    <p class="mt-6 text-lg leading-relaxed">Anna Sampas graduated from Harvard Law School in 1994. She embarked on a career that encompasses a variety of leadership roles in fields ranging from IT to rental properties. Much of her career has been spent in intellectual property licensing. She led the intellectual property transactions practice at Sullivan &amp; Cromwell where she worked closely with MPEG LA, the first patent pool licensing company (now a part of VIA LA Licensing) and Thompson Licensing, which licensed the extensive patent portfolio of what was then Thompson SA. She also represented SK Hynix in various semiconductor licensing projects, including its first relationship with TSMC.</p>
+                    <p class="mt-4 text-lg leading-relaxed">Anna was also the lead technology lawyer for NBC Universal from 2007 to 2012 negotiating a wide range of in-bound software, development, service and hardware agreements, as well as leading the documentation of various internet services and advertising relationships. She developed the East Coast legal team for technology acquisition, internet advertising and managed the legal aspects of adding emerging technologies to the NBC business.</p>
+                    <p class="mt-4 text-lg leading-relaxed">In addition, Anna has deep entrepreneurial experience. While working as an attorney, and then later full time, Anna developed a real estate business where she purchased, renovated and rented residential and vacation apartments and homes. Early in her career, she was general counsel of an IT services company which was seeking to leverage ties to an Indian IT and services labor pool to develop chat center services. Currently, in addition to her role at InfraX AI, Anna is bringing together her entrepreneurial experience and her service to her community (which in the past included serving on the Board of the Brooklyn Academy of Music and several education related projects) to found and grow, Dåna Pada, a charity that sends trained therapists, teachers and doctors to assist children with special needs in third world countries.</p>
+                </div>
+            </div>
+
             <!-- Neal -->
-            <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div id="neal-kissel" class="bio-anchor grid md:grid-cols-12 gap-12 items-center">
                 <div class="md:col-span-5 flex justify-center">
                     <img src="neal.png" class="rounded-3xl w-80 h-80 object-cover shadow-2xl">
                 </div>
@@ -135,17 +138,15 @@
                 </div>
             </div>
 
-            <!-- Anna -->
-            <div class="grid md:grid-cols-12 gap-12 items-center">
+            <!-- Robin -->
+            <div id="robin-bloomfield" class="bio-anchor grid md:grid-cols-12 gap-12 items-center">
                 <div class="md:col-span-5 flex justify-center">
-                    <img src="anna.jpg" class="rounded-3xl w-80 h-80 object-cover object-top shadow-2xl">
+                    <img src="robin.jpeg" class="rounded-3xl w-80 h-80 object-cover shadow-2xl">
                 </div>
                 <div class="md:col-span-7">
-                    <h2 class="text-3xl font-semibold">Anna Sampas</h2>
-                    <p class="text-amber-400">IP Advisor</p>
-                    <p class="mt-6 text-lg leading-relaxed">Anna Sampas graduated from Harvard Law School in 1994. She embarked on a career that encompasses a variety of leadership roles in fields ranging from IT to rental properties. Much of her career has been spent in intellectual property licensing. She led the intellectual property transactions practice at Sullivan &amp; Cromwell where she worked closely with MPEG LA, the first patent pool licensing company (now a part of VIA LA Licensing) and Thompson Licensing, which licensed the extensive patent portfolio of what was then Thompson SA. She also represented SK Hynix in various semiconductor licensing projects, including its first relationship with TSMC.</p>
-                    <p class="mt-4 text-lg leading-relaxed">Anna was also the lead technology lawyer for NBC Universal from 2007 to 2012 negotiating a wide range of in-bound software, development, service and hardware agreements, as well as leading the documentation of various internet services and advertising relationships. She developed the East Coast legal team for technology acquisition, internet advertising and managed the legal aspects of adding emerging technologies to the NBC business.</p>
-                    <p class="mt-4 text-lg leading-relaxed">In addition, Anna has deep entrepreneurial experience. While working as an attorney, and then later full time, Anna developed a real estate business where she purchased, renovated and rented residential and vacation apartments and homes. Early in her career, she was general counsel of an IT services company which was seeking to leverage ties to an Indian IT and services labor pool to develop chat center services. Currently, in addition to her role at InfraX AI, Anna is bringing together her entrepreneurial experience and her service to her community (which in the past included serving on the Board of the Brooklyn Academy of Music and several education related projects) to found and grow, Dåna Pada, a charity that sends trained therapists, teachers and doctors to assist children with special needs in third world countries.</p>
+                    <h2 class="text-3xl font-semibold">Robin Bloomfield</h2>
+                    <p class="text-amber-400">Director of Operations / Office Manager</p>
+                    <p class="mt-6 text-lg leading-relaxed">Robin Bloomfield has over 20 years of experience in the legal field and in office administration and management. She brings with her a wealth of knowledge and leadership to every role she undertakes. Her background spans a wide range of legal practices, including state and federal litigation, medical malpractice law, personal injury law, employment law, school administration law, school financial regulations and school election law. This diverse expertise has equipped her with a deep understanding of complex legal operations and the ability to manage multifaceted projects with precision. Robin is known for her exceptional organizational skills, key attention to detail, and a results-driven approach. She excels at managing operations, streamlining processes, and ensuring that projects are seen through to successful completion. Her time management and ability to prioritize make her a reliable leader in fast-paced, high-stakes environments. Beyond her professional accomplishments, Robin is a dedicated community member. She has been an active volunteer in her church, community and local public schools, serving as PTO treasurer, fundraising & event coordinator and volunteering as a Reading Recovery Coordinator, where she organized and led community volunteers to support early literacy initiatives. Her commitment to service, both in and out of the office, reflects her collaborative spirit and strong leadership. Robin’s blend of legal expertise, operational savvy, and community involvement, make her a dynamic and dependable force in any organization.</p>
                 </div>
             </div>
         </div>
